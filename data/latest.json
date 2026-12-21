@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20 11:08 KST",
+  "updated_at": "2026-12-21 11:27 KST",
   "data_freshness": {
-    "stocks": "2026-12-20",
+    "stocks": "2026-12-21",
     "trade": "2026.10 (확정치)"
   },
   "nasdaq": [
@@ -17,9 +17,9 @@
       "week52_high": 243.37,
       "week52_low": 118.25,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
+      "sector_fwd_per": 16.0,
       "premium": -58.2,
-      "fwd_premium": -47.2,
+      "fwd_premium": -46.9,
       "judge": "역프",
       "fwd_judge": "저평가"
     },
@@ -52,10 +52,10 @@
       "market_cap_b": 3357.8,
       "week52_high": 559.15,
       "week52_low": 349.2,
-      "sector_per": 48.9,
-      "sector_fwd_per": 29.1,
-      "premium": -51.7,
-      "fwd_premium": -35.7,
+      "sector_per": 49.3,
+      "sector_fwd_per": 29.2,
+      "premium": -52.1,
+      "fwd_premium": -36.0,
       "judge": "역프",
       "fwd_judge": "저평가"
     },
@@ -82,8 +82,8 @@
       "name": "테슬라",
       "sector": "전기차",
       "benchmark": "DRIV",
-      "per": 437.0,
-      "fwd_per": 181.7,
+      "per": 414.0,
+      "fwd_per": 182.6,
       "price": 393.33,
       "market_cap_b": 1554.7,
       "week52_high": 498.83,
@@ -106,9 +106,9 @@
       "market_cap_b": 1821.2,
       "week52_high": 779.82,
       "week52_low": 520.26,
-      "sector_per": 18.9,
+      "sector_per": 18.8,
       "sector_fwd_per": 18.2,
-      "premium": 28.6,
+      "premium": 29.3,
       "fwd_premium": 9.9,
       "judge": "약고평가",
       "fwd_judge": "중립"
@@ -118,15 +118,15 @@
       "name": "알파벳",
       "sector": "인터넷/검색",
       "benchmark": "XLC",
-      "per": 14.8,
+      "per": 14.6,
       "fwd_per": 18.3,
       "price": 282.49,
       "market_cap_b": 3472.9,
       "week52_high": 408.61,
       "week52_low": 259.0,
-      "sector_per": 18.9,
+      "sector_per": 18.8,
       "sector_fwd_per": 18.2,
-      "premium": -21.7,
+      "premium": -22.3,
       "fwd_premium": 0.5,
       "judge": "저평가",
       "fwd_judge": "중립"
@@ -143,9 +143,9 @@
       "week52_high": 495.0,
       "week52_low": 278.0,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
+      "sector_fwd_per": 16.0,
       "premium": 18.1,
-      "fwd_premium": -21.1,
+      "fwd_premium": -20.6,
       "judge": "중립",
       "fwd_judge": "저평가"
     },
@@ -154,7 +154,7 @@
       "name": "코스트코",
       "sector": "창고형소매",
       "benchmark": "XRT",
-      "per": 46.5,
+      "per": 47.5,
       "fwd_per": 41.5,
       "price": 1041.02,
       "market_cap_b": 462.0,
@@ -178,9 +178,9 @@
       "market_cap_b": 252.7,
       "week52_high": 108.95,
       "week52_low": 56.56,
-      "sector_per": 18.9,
+      "sector_per": 18.8,
       "sector_fwd_per": 18.2,
-      "premium": -7.4,
+      "premium": -6.9,
       "fwd_premium": -9.9,
       "judge": "중립",
       "fwd_judge": "중립"
@@ -197,9 +197,9 @@
       "week52_high": 658.52,
       "week52_low": 188.22,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
+      "sector_fwd_per": 16.0,
       "premium": 209.6,
-      "fwd_premium": 80.7,
+      "fwd_premium": 81.9,
       "judge": "고평가",
       "fwd_judge": "고평가"
     },
@@ -214,10 +214,10 @@
       "market_cap_b": 378.2,
       "week52_high": 250.25,
       "week52_low": 92.27,
-      "sector_per": 48.9,
-      "sector_fwd_per": 29.1,
-      "premium": -58.1,
-      "fwd_premium": -61.9,
+      "sector_per": 49.3,
+      "sector_fwd_per": 29.2,
+      "premium": -58.4,
+      "fwd_premium": -62.0,
       "judge": "역프",
       "fwd_judge": "역프"
     },
@@ -233,9 +233,9 @@
       "week52_high": 259.92,
       "week52_low": 121.99,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
+      "sector_fwd_per": 16.0,
       "premium": -62.4,
-      "fwd_premium": -13.7,
+      "fwd_premium": -13.1,
       "judge": "역프",
       "fwd_judge": "중립"
     },
@@ -251,9 +251,9 @@
       "week52_high": 1255.0,
       "week52_low": 268.29,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
+      "sector_fwd_per": 16.0,
       "premium": -78.0,
-      "fwd_premium": -75.8,
+      "fwd_premium": -75.6,
       "judge": "역프",
       "fwd_judge": "역프"
     },
@@ -269,9 +269,9 @@
       "week52_high": 739.67,
       "week52_low": 255.96,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
+      "sector_fwd_per": 16.0,
       "premium": -26.8,
-      "fwd_premium": -18.0,
+      "fwd_premium": -17.5,
       "judge": "저평가",
       "fwd_judge": "중립"
     },
@@ -287,9 +287,9 @@
       "week52_high": 438.5,
       "week52_low": 170.76,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
+      "sector_fwd_per": 16.0,
       "premium": -16.9,
-      "fwd_premium": 0.0,
+      "fwd_premium": 0.6,
       "judge": "중립",
       "fwd_judge": "중립"
     },
@@ -298,16 +298,16 @@
       "name": "KLA",
       "sector": "반도체검사",
       "benchmark": "SOXX",
-      "per": 37.9,
-      "fwd_per": 21.7,
+      "per": 38.4,
+      "fwd_per": 21.5,
       "price": 152.82,
       "market_cap_b": 199.1,
       "week52_high": 307.37,
       "week52_low": 121.409,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
-      "premium": 7.1,
-      "fwd_premium": 34.8,
+      "sector_fwd_per": 16.0,
+      "premium": 8.5,
+      "fwd_premium": 34.4,
       "judge": "중립",
       "fwd_judge": "약고평가"
     },
@@ -316,16 +316,16 @@
       "name": "팔란티어",
       "sector": "AI분석SW",
       "benchmark": "IGV",
-      "per": 134.4,
-      "fwd_per": 79.6,
+      "per": 137.1,
+      "fwd_per": 80.3,
       "price": 204.26,
       "market_cap_b": 492.2,
       "week52_high": 212.94,
       "week52_low": 106.37,
-      "sector_per": 48.9,
-      "sector_fwd_per": 29.1,
-      "premium": 174.8,
-      "fwd_premium": 173.5,
+      "sector_per": 49.3,
+      "sector_fwd_per": 29.2,
+      "premium": 178.1,
+      "fwd_premium": 175.0,
       "judge": "고평가",
       "fwd_judge": "고평가"
     },
@@ -352,16 +352,16 @@
       "name": "인튜이트",
       "sector": "세금/회계SW",
       "benchmark": "IGV",
-      "per": 15.8,
+      "per": 15.6,
       "fwd_per": 10.7,
       "price": 277.76,
       "market_cap_b": 73.2,
       "week52_high": 679.26,
       "week52_low": 252.84,
-      "sector_per": 48.9,
-      "sector_fwd_per": 29.1,
-      "premium": -67.7,
-      "fwd_premium": -63.2,
+      "sector_per": 49.3,
+      "sector_fwd_per": 29.2,
+      "premium": -68.4,
+      "fwd_premium": -63.4,
       "judge": "역프",
       "fwd_judge": "역프"
     },
@@ -370,7 +370,7 @@
       "name": "인튜이티브서지컬",
       "sector": "로봇수술",
       "benchmark": "XHE",
-      "per": 50.5,
+      "per": 51.5,
       "fwd_per": 33.5,
       "price": 417.49,
       "market_cap_b": 144.7,
@@ -395,9 +395,9 @@
       "week52_high": 334.03,
       "week52_low": 173.44,
       "sector_per": 35.4,
-      "sector_fwd_per": 16.1,
+      "sector_fwd_per": 16.0,
       "premium": 6.5,
-      "fwd_premium": 58.4,
+      "fwd_premium": 59.4,
       "judge": "중립",
       "fwd_judge": "고평가"
     },
@@ -412,10 +412,10 @@
       "market_cap_b": 516.3,
       "week52_high": 132.32,
       "week52_low": 72.8,
-      "sector_per": 48.9,
-      "sector_fwd_per": 29.1,
-      "premium": -28.8,
-      "fwd_premium": -25.4,
+      "sector_per": 49.3,
+      "sector_fwd_per": 29.2,
+      "premium": -29.4,
+      "fwd_premium": -25.7,
       "judge": "저평가",
       "fwd_judge": "저평가"
     },
@@ -448,10 +448,10 @@
       "market_cap_b": 89.0,
       "week52_high": 416.69,
       "week52_low": 262.75,
-      "sector_per": 48.9,
-      "sector_fwd_per": 29.1,
-      "premium": 31.1,
-      "fwd_premium": 13.1,
+      "sector_per": 49.3,
+      "sector_fwd_per": 29.2,
+      "premium": 30.0,
+      "fwd_premium": 12.7,
       "judge": "약고평가",
       "fwd_judge": "중립"
     }
@@ -467,10 +467,10 @@
       "kimpo": null,
       "kr_fwd": 2.4,
       "us_fwd": 3.9,
-      "fwd_kimpo": -39.3,
+      "fwd_kimpo": -39.0,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 178100.0
+      "price": 179000.0
     },
     {
       "code": "000660",
@@ -482,10 +482,10 @@
       "kimpo": null,
       "kr_fwd": 2.3,
       "us_fwd": 3.9,
-      "fwd_kimpo": -41.0,
+      "fwd_kimpo": -41.2,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 1225000.0
+      "price": 1221000.0
     },
     {
       "code": "402340",
@@ -497,10 +497,10 @@
       "kimpo": null,
       "kr_fwd": 1.5,
       "us_fwd": 8.5,
-      "fwd_kimpo": -82.2,
+      "fwd_kimpo": -82.0,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 712000.0
+      "price": 718000.0
     },
     {
       "code": "005380",
@@ -508,14 +508,14 @@
       "sector": "자동차/EV",
       "us_ref": "TSLA",
       "kr_per": null,
-      "us_per": 437.0,
+      "us_per": 414.0,
       "kimpo": null,
-      "kr_fwd": 6.8,
-      "us_fwd": 181.7,
-      "fwd_kimpo": -96.2,
+      "kr_fwd": 7.6,
+      "us_fwd": 182.6,
+      "fwd_kimpo": -95.9,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 272500.0
+      "price": 302000.0
     },
     {
       "code": "009150",
@@ -527,10 +527,10 @@
       "kimpo": null,
       "kr_fwd": 19.1,
       "us_fwd": 20.5,
-      "fwd_kimpo": -6.9,
+      "fwd_kimpo": -6.6,
       "judge": "적자/무의미",
       "fwd_judge": "중립",
-      "price": 977000.0
+      "price": 980000.0
     },
     {
       "code": "329180",
@@ -538,14 +538,14 @@
       "sector": "방산/항공",
       "us_ref": "RTX",
       "kr_per": null,
-      "us_per": 32.8,
+      "us_per": 32.0,
       "kimpo": null,
       "kr_fwd": 8.2,
       "us_fwd": 24.9,
       "fwd_kimpo": -67.2,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 275000.0
+      "price": 275250.0
     },
     {
       "code": "012450",
@@ -553,14 +553,14 @@
       "sector": "방산/항공",
       "us_ref": "RTX",
       "kr_per": null,
-      "us_per": 32.8,
+      "us_per": 32.0,
       "kimpo": null,
-      "kr_fwd": 12.1,
+      "kr_fwd": 12.8,
       "us_fwd": 24.9,
-      "fwd_kimpo": -51.4,
+      "fwd_kimpo": -48.6,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 627000.0
+      "price": 663000.0
     },
     {
       "code": "000270",
@@ -568,14 +568,14 @@
       "sector": "자동차/EV",
       "us_ref": "TSLA",
       "kr_per": null,
-      "us_per": 437.0,
+      "us_per": 414.0,
       "kimpo": null,
-      "kr_fwd": 5.1,
-      "us_fwd": 181.7,
-      "fwd_kimpo": -97.2,
+      "kr_fwd": 5.5,
+      "us_fwd": 182.6,
+      "fwd_kimpo": -97.0,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 96300.0
+      "price": 102600.0
     },
     {
       "code": "012330",
@@ -583,14 +583,14 @@
       "sector": "자동차/EV",
       "us_ref": "TSLA",
       "kr_per": null,
-      "us_per": 437.0,
+      "us_per": 414.0,
       "kimpo": null,
-      "kr_fwd": 8.6,
-      "us_fwd": 181.7,
-      "fwd_kimpo": -95.3,
+      "kr_fwd": 9.3,
+      "us_fwd": 182.6,
+      "fwd_kimpo": -94.9,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 412000.0
+      "price": 446000.0
     },
     {
       "code": "105560",
@@ -600,12 +600,12 @@
       "kr_per": null,
       "us_per": 12.6,
       "kimpo": null,
-      "kr_fwd": 6.8,
+      "kr_fwd": 6.9,
       "us_fwd": 11.9,
-      "fwd_kimpo": -42.5,
+      "fwd_kimpo": -41.8,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 137500.0
+      "price": 139100.0
     },
     {
       "code": "028260",
@@ -615,12 +615,12 @@
       "kr_per": null,
       "us_per": 22.4,
       "kimpo": null,
-      "kr_fwd": 12.3,
+      "kr_fwd": 12.7,
       "us_fwd": 17.7,
-      "fwd_kimpo": -30.3,
+      "fwd_kimpo": -28.0,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 295500.0
+      "price": 305500.0
     },
     {
       "code": "207940",
@@ -630,12 +630,12 @@
       "kr_per": null,
       "us_per": 43.0,
       "kimpo": null,
-      "kr_fwd": 29.7,
+      "kr_fwd": 29.4,
       "us_fwd": 25.7,
-      "fwd_kimpo": 15.6,
+      "fwd_kimpo": 14.3,
       "judge": "적자/무의미",
       "fwd_judge": "중립",
-      "price": 1377000.0
+      "price": 1361000.0
     },
     {
       "code": "055550",
@@ -647,10 +647,10 @@
       "kimpo": null,
       "kr_fwd": 6.3,
       "us_fwd": 11.9,
-      "fwd_kimpo": -47.5,
+      "fwd_kimpo": -46.9,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 82600.0
+      "price": 83500.0
     },
     {
       "code": "068270",
@@ -660,12 +660,12 @@
       "kr_per": null,
       "us_per": 43.0,
       "kimpo": null,
-      "kr_fwd": 26.5,
+      "kr_fwd": 26.1,
       "us_fwd": 25.7,
-      "fwd_kimpo": 3.2,
+      "fwd_kimpo": 1.7,
       "judge": "적자/무의미",
       "fwd_judge": "중립",
-      "price": 211500.0
+      "price": 208500.0
     },
     {
       "code": "042660",
@@ -673,14 +673,14 @@
       "sector": "방산/항공",
       "us_ref": "RTX",
       "kr_per": null,
-      "us_per": 32.8,
+      "us_per": 32.0,
       "kimpo": null,
-      "kr_fwd": 9.3,
+      "kr_fwd": 9.1,
       "us_fwd": 24.9,
-      "fwd_kimpo": -62.7,
+      "fwd_kimpo": -63.4,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 53000.0
+      "price": 51900.0
     },
     {
       "code": "267260",
@@ -690,12 +690,12 @@
       "kr_per": null,
       "us_per": 33.1,
       "kimpo": null,
-      "kr_fwd": 17.3,
+      "kr_fwd": 17.5,
       "us_fwd": 20.5,
-      "fwd_kimpo": -15.4,
+      "fwd_kimpo": -14.6,
       "judge": "적자/무의미",
       "fwd_judge": "중립",
-      "price": 549000.0
+      "price": 554000.0
     },
     {
       "code": "010120",
@@ -705,12 +705,12 @@
       "kr_per": null,
       "us_per": 33.1,
       "kimpo": null,
-      "kr_fwd": 28.3,
+      "kr_fwd": 28.1,
       "us_fwd": 20.5,
-      "fwd_kimpo": 38.0,
+      "fwd_kimpo": 37.0,
       "judge": "적자/무의미",
       "fwd_judge": "김프",
-      "price": 154900.0
+      "price": 153700.0
     },
     {
       "code": "066570",
@@ -720,12 +720,12 @@
       "kr_per": null,
       "us_per": 36.6,
       "kimpo": null,
-      "kr_fwd": 10.1,
+      "kr_fwd": 10.6,
       "us_fwd": 31.9,
-      "fwd_kimpo": -68.5,
+      "fwd_kimpo": -66.6,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 161700.0
+      "price": 171200.0
     },
     {
       "code": "298040",
@@ -735,12 +735,12 @@
       "kr_per": null,
       "us_per": 33.1,
       "kimpo": null,
-      "kr_fwd": 18.4,
+      "kr_fwd": 18.3,
       "us_fwd": 20.5,
-      "fwd_kimpo": -10.4,
+      "fwd_kimpo": -10.9,
       "judge": "적자/무의미",
       "fwd_judge": "중립",
-      "price": 2189000.0
+      "price": 2177000.0
     },
     {
       "code": "005490",
@@ -748,14 +748,14 @@
       "sector": "철강/소재",
       "us_ref": "NUE",
       "kr_per": null,
-      "us_per": 17.2,
+      "us_per": 17.0,
       "kimpo": null,
-      "kr_fwd": 10.1,
+      "kr_fwd": 10.2,
       "us_fwd": 11.0,
-      "fwd_kimpo": -8.3,
+      "fwd_kimpo": -7.1,
       "judge": "적자/무의미",
       "fwd_judge": "중립",
-      "price": 274000.0
+      "price": 277500.0
     },
     {
       "code": "086790",
@@ -767,10 +767,10 @@
       "kimpo": null,
       "kr_fwd": 6.2,
       "us_fwd": 11.9,
-      "fwd_kimpo": -47.9,
+      "fwd_kimpo": -48.1,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 109600.0
+      "price": 109000.0
     },
     {
       "code": "009540",
@@ -778,14 +778,14 @@
       "sector": "방산/항공",
       "us_ref": "RTX",
       "kr_per": null,
-      "us_per": 32.8,
+      "us_per": 32.0,
       "kimpo": null,
-      "kr_fwd": 4.1,
+      "kr_fwd": 4.2,
       "us_fwd": 24.9,
-      "fwd_kimpo": -83.5,
+      "fwd_kimpo": -83.1,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 252500.0
+      "price": 259500.0
     },
     {
       "code": "035420",
@@ -793,14 +793,14 @@
       "sector": "인터넷 플랫폼",
       "us_ref": "GOOGL",
       "kr_per": null,
-      "us_per": 14.8,
+      "us_per": 14.6,
       "kimpo": null,
-      "kr_fwd": 11.6,
+      "kr_fwd": 12.1,
       "us_fwd": 18.3,
-      "fwd_kimpo": -36.7,
+      "fwd_kimpo": -33.6,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 150900.0
+      "price": 158300.0
     },
     {
       "code": "034020",
@@ -810,12 +810,12 @@
       "kr_per": null,
       "us_per": 21.5,
       "kimpo": null,
-      "kr_fwd": 53.6,
+      "kr_fwd": 55.4,
       "us_fwd": 30.9,
-      "fwd_kimpo": 73.4,
+      "fwd_kimpo": 79.3,
       "judge": "적자/무의미",
       "fwd_judge": "김프",
-      "price": 50400.0
+      "price": 52100.0
     },
     {
       "code": "034730",
@@ -827,19 +827,19 @@
       "kimpo": null,
       "kr_fwd": 2.6,
       "us_fwd": 17.7,
-      "fwd_kimpo": -85.6,
+      "fwd_kimpo": -85.5,
       "judge": "적자/무의미",
       "fwd_judge": "역프",
-      "price": 531000.0
+      "price": 535000.0
     }
   ],
   "trade": {
     "period": "2026.10 (확정치)",
-    "export_total_usd_bn": 1153.4,
+    "export_total_usd_bn": null,
     "export_yoy_pct": null,
     "semiconductor_usd_bn": 400.2,
     "semiconductor_yoy_pct": 203.8,
-    "semiconductor_share_pct": 34.7,
+    "semiconductor_share_pct": null,
     "trade_balance_usd_bn": 386.7,
     "items": [
       {
@@ -864,11 +864,16 @@
       },
       {
         "name": "승용차",
-        "yoy": 16.3,
+        "yoy": 0,
         "direction": "up"
       }
     ],
     "countries": [
+      {
+        "name": "대만",
+        "yoy": 70.1,
+        "direction": "up"
+      },
       {
         "name": "중국",
         "yoy": 133.9,
@@ -920,88 +925,6 @@
         "pct": 41.7
       }
     ],
-    "source": "customs_api",
-    "semiconductor_history": [
-      {
-        "label": "'23 1Q",
-        "pct": 18.5
-      },
-      {
-        "label": "'23 2Q",
-        "pct": 19.8
-      },
-      {
-        "label": "'23 3Q",
-        "pct": 21.5
-      },
-      {
-        "label": "'23 4Q",
-        "pct": 22.8
-      },
-      {
-        "label": "'24 1Q",
-        "pct": 20.5
-      },
-      {
-        "label": "'24 2Q",
-        "pct": 21.0
-      },
-      {
-        "label": "'24 3Q",
-        "pct": 21.8
-      },
-      {
-        "label": "'24 4Q",
-        "pct": 22.5
-      },
-      {
-        "label": "'25 1Q",
-        "pct": 21.0
-      },
-      {
-        "label": "'25 2Q",
-        "pct": 23.5
-      },
-      {
-        "label": "'25 3Q",
-        "pct": 26.0
-      },
-      {
-        "label": "'25 4Q",
-        "pct": 27.5
-      },
-      {
-        "label": "'26 1Q",
-        "pct": 28.5
-      },
-      {
-        "label": "'26 4월",
-        "pct": 29.4
-      },
-      {
-        "label": "'26 5월",
-        "pct": 41.7
-      },
-      {
-        "label": "'26 6월",
-        "pct": 32.9
-      },
-      {
-        "label": "'26 7월",
-        "pct": 33.0
-      },
-      {
-        "label": "'26 8월",
-        "pct": 38.9
-      },
-      {
-        "label": "'26 9월",
-        "pct": 35.6
-      },
-      {
-        "label": "'26 10월",
-        "pct": 34.7
-      }
-    ]
+    "source": "customs_api"
   }
 }
