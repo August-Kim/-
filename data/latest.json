@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26 12:15 KST",
+  "updated_at": "2026-12-27 11:44 KST",
   "data_freshness": {
-    "stocks": "2026-12-26",
+    "stocks": "2026-12-27",
     "trade": "2026.10 (확정치)"
   },
   "nasdaq": [
@@ -86,7 +86,7 @@
       "fwd_per": 182.2,
       "price": 393.52,
       "market_cap_b": 1555.5,
-      "week52_high": 489.09,
+      "week52_high": 469.4,
       "week52_low": 297.38,
       "sector_per": null,
       "sector_fwd_per": null,
@@ -891,7 +891,7 @@
       },
       {
         "name": "일본",
-        "yoy": 42.0,
+        "yoy": 0,
         "direction": "up"
       }
     ],
